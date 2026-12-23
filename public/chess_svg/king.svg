@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 180" fill="#FF3814">
+  <!-- Cross Finial -->
+  <path d="M 56 12 H 64 V 19 H 71 V 27 H 64 V 35 H 56 V 27 H 49 V 19 H 56 Z" />
+  <!-- Cross Pedestal -->
+  <rect x="48" y="38" width="24" height="4" rx="2" />
+  <!-- Crown Bowl -->
+  <path d="M 34 48 C 46 43 74 43 86 48 L 77 70 H 43 Z" />
+  <!-- Upper Collar -->
+  <rect x="40" y="74" width="40" height="5" rx="2.5" />
+  <!-- Lower Collar -->
+  <rect x="34" y="82" width="52" height="6" rx="3" />
+  <!-- Body -->
+  <path d="M 43 92 H 77 C 78 114 82 132 88 142 H 32 C 38 132 42 114 43 92 Z" />
+  <!-- Upper Base -->
+  <path d="M 28 146 H 92 L 96 157 H 24 Z" />
+  <!-- Bottom Base Plate -->
+  <rect x="20" y="161" width="80" height="9" rx="2.5" />
+</svg>

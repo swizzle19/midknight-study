@@ -1,0 +1,124 @@
+.ms-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--nav-bg);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.ms-header-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0.75rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.ms-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-decoration: none;
+  color: var(--secondary-one);
+  font-weight: 800;
+  font-size: 1.12rem;
+  letter-spacing: -0.02em;
+}
+
+.ms-brand-logo {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 1px solid var(--border-color);
+}
+
+.ms-brand-accent {
+  color: var(--primary-one);
+}
+
+.ms-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.ms-dev-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.42rem 0.7rem;
+  border-radius: 999px;
+  border: 1px dashed var(--primary-two);
+  background-color: var(--teal-light);
+  color: var(--primary-two);
+  cursor: pointer;
+}
+
+.ms-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  background-color: var(--secondary-charcoal);
+  color: var(--secondary-one);
+  cursor: pointer;
+  transition: border-color 0.15s ease;
+}
+
+.ms-icon-btn:hover {
+  border-color: var(--primary-one);
+}
+
+.ms-auth-btn {
+  padding: 0.5rem 0.95rem;
+  font-size: 0.86rem;
+}
+
+.ms-profile-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.32rem 0.75rem 0.32rem 0.35rem;
+  border-radius: 999px;
+  text-decoration: none;
+  color: var(--secondary-one);
+  background-color: var(--secondary-charcoal);
+  border: 1px solid var(--border-color);
+  font-weight: 700;
+  font-size: 0.88rem;
+  transition: border-color 0.15s ease;
+}
+
+.ms-profile-pill:hover {
+  border-color: var(--primary-one);
+}
+
+.ms-profile-avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: var(--primary-light);
+  color: var(--primary-one);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 520px) {
+  .ms-profile-name {
+    display: none;
+  }
+  .ms-profile-pill {
+    padding: 0.3rem;
+  }
+}

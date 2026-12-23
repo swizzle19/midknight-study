@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 180" fill="#FF3814">
+  <!-- Main Head & Neck with Negative Space Eye Cutout -->
+  <path fill-rule="evenodd" d="
+    M 33 142 
+    C 33 120 46 112 56 97 
+    C 48 99 42 103 34 103 
+    C 26 103 22 97 22 90 
+    C 22 83 36 69 49 62 
+    L 47 47 
+    L 59 57 
+    C 77 62 88 79 88 105 
+    C 88 120 84 133 81 142 
+    Z
+    M 46 74 L 54 71 L 51 77 L 43 79 Z" />
+  <!-- Detached Mane Strip -->
+  <path d="M 65 56 C 86 62 98 81 98 106 C 98 121 94 133 91 142 H 85 C 88 133 92 120 92 105 C 92 78 80 61 65 56 Z" />
+  <!-- Upper Base -->
+  <path d="M 28 146 H 92 L 96 157 H 24 Z" />
+  <!-- Bottom Base Plate -->
+  <rect x="20" y="161" width="80" height="9" rx="2.5" />
+</svg>

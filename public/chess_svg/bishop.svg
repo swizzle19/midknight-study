@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 180" fill="#FF3814">
+  <!-- Finial (Top Ball) -->
+  <circle cx="60" cy="40" r="6" />
+  <!-- Mitre Head with Negative Space Diagonal Slit -->
+  <path d="
+    M 60 46 
+    C 75 52 82 66 82 77 
+    C 82 86 76 92 69 94 
+    H 51 
+    C 44 92 38 86 38 77 
+    C 38 69 42 60 48 53 
+    L 59 67 
+    L 63 63 
+    L 52 49 
+    C 55 47 57 46 60 46 Z" />
+  <!-- Upper Collar -->
+  <rect x="42" y="98" width="36" height="5" rx="2.5" />
+  <!-- Lower Collar -->
+  <rect x="36" y="106" width="48" height="6" rx="3" />
+  <!-- Body -->
+  <path d="M 45 116 H 75 C 76 128 81 136 88 142 H 32 C 39 136 44 128 45 116 Z" />
+  <!-- Upper Base -->
+  <path d="M 28 146 H 92 L 96 157 H 24 Z" />
+  <!-- Bottom Base Plate -->
+  <rect x="20" y="161" width="80" height="9" rx="2.5" />
+</svg>

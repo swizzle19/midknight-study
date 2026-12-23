@@ -1,0 +1,205 @@
+@font-face {
+  font-family: "Outfit";
+  src: url("./assets/fonts/Outfit-Thin.ttf") format("truetype");
+  font-weight: 100;
+}
+@font-face {
+  font-family: "Outfit";
+  src: url("./assets/fonts/Outfit-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+}
+@font-face {
+  font-family: "Outfit";
+  src: url("./assets/fonts/Outfit-Light.ttf") format("truetype");
+  font-weight: 300;
+}
+@font-face {
+  font-family: "Outfit";
+  src: url("./assets/fonts/Outfit-Regular.ttf") format("truetype");
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Outfit";
+  src: url("./assets/fonts/Outfit-Medium.ttf") format("truetype");
+  font-weight: 500;
+}
+@font-face {
+  font-family: "Outfit";
+  src: url("./assets/fonts/Outfit-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+}
+@font-face {
+  font-family: "Outfit";
+  src: url("./assets/fonts/Outfit-Bold.ttf") format("truetype");
+  font-weight: 700;
+}
+@font-face {
+  font-family: "Outfit";
+  src: url("./assets/fonts/Outfit-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+}
+@font-face {
+  font-family: "Outfit";
+  src: url("./assets/fonts/Outfit-Black.ttf") format("truetype");
+  font-weight: 900;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+:root {
+  /* Brand Colors */
+  --primary-one: #FF3814;
+  --primary-light: rgba(255, 56, 20, 0.14);
+  --primary-bright: #ff8038;
+  --primary-two: #14B8A6;
+  --teal-light: rgba(20, 184, 166, 0.14);
+
+  /* True Dark Mode Defaults */
+  --secondary-one: #F8F5F2;
+  --secondary-two: #070A0D;
+  --secondary-charcoal: #12161F;
+  --secondary-background: #1A202C;
+
+  --soft-black: rgba(255, 255, 255, 0.06);
+  --border-color: #222936;
+  --border-color2: #1B212C;
+  --muted-color: #9CA3AF;
+  --line-color: rgba(248, 245, 242, 0.15);
+  --nav-bg: rgba(7, 10, 13, 0.85);
+  --card-shadow: 0 14px 34px rgba(0, 0, 0, 0.45);
+
+  /* Status Colors */
+  --correct-green: #00ffc2;
+  --correct-green2: #00D26A;
+  --close-yellow: #FFC107;
+  --incorrect-gray: #3A3F47;
+  --incorrect-red: #ff2968;
+  --discord-blurple: #5865F2;
+}
+
+body.light-mode {
+  --secondary-one: #070A0D;
+  --secondary-two: #F8F5F2;
+  --secondary-charcoal: #FFFFFF;
+  --secondary-background: #F1EFEA;
+
+  --soft-black: rgba(7, 10, 13, 0.05);
+  --border-color: #E2E8F0;
+  --border-color2: #EDF2F7;
+  --muted-color: #525866;
+  --line-color: rgba(7, 10, 13, 0.1);
+  --nav-bg: rgba(248, 245, 242, 0.88);
+  --card-shadow: 0 12px 28px rgba(7, 10, 13, 0.06);
+
+  --primary-light: rgba(255, 56, 20, 0.1);
+  --teal-light: rgba(20, 184, 166, 0.12);
+}
+
+body {
+  font-family: "Outfit", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--secondary-two);
+  color: var(--secondary-one);
+  transition: background-color 0.25s ease, color 0.25s ease;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* =========================================
+   GLOBAL SHARED LAYOUT & BUTTON UTILITIES
+   ========================================= */
+
+.ms-wrapper {
+  position: relative;
+  min-height: 100vh;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.ms-main {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 6.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.ms-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 0.95rem;
+  border-radius: 12px;
+  padding: 0.75rem 1.4rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  border: none;
+}
+
+.ms-btn:active {
+  transform: scale(0.98);
+}
+
+.ms-btn-primary {
+  background-color: var(--primary-one);
+  color: #F8F5F2;
+  box-shadow: 0 6px 20px rgba(255, 56, 20, 0.3);
+}
+
+.ms-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(255, 56, 20, 0.45);
+}
+
+.ms-btn-secondary {
+  background-color: var(--secondary-charcoal);
+  color: var(--secondary-one);
+  border: 1px solid var(--border-color);
+}
+
+.ms-btn-secondary:hover {
+  border-color: var(--primary-one);
+  transform: translateY(-2px);
+}
+
+.ms-btn-teal {
+  background-color: var(--primary-two);
+  color: #070A0D;
+  font-weight: 800;
+}
+
+.ms-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  width: fit-content;
+}
+
+.ms-badge-red {
+  background-color: var(--primary-light);
+  color: var(--primary-one);
+}
+
+.ms-badge-teal {
+  background-color: var(--teal-light);
+  color: var(--primary-two);
+}

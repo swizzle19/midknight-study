@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 180" fill="#FF3814">
+  <!-- Battlements / Turret Top -->
+  <path d="M 34 62 H 46 V 71 H 54 V 62 H 66 V 71 H 74 V 62 H 86 V 83 H 34 Z" />
+  <!-- Collar -->
+  <path d="M 35 87 H 85 L 81 94 H 39 Z" />
+  <!-- Tower Body -->
+  <path d="M 41 98 H 79 L 85 142 H 35 Z" />
+  <!-- Upper Base -->
+  <path d="M 28 146 H 92 L 96 157 H 24 Z" />
+  <!-- Bottom Base Plate -->
+  <rect x="20" y="161" width="80" height="9" rx="2.5" />
+</svg>

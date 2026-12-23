@@ -1,0 +1,627 @@
+.ms-games-main {
+  gap: 1.35rem;
+  padding-top: 1.5rem;
+}
+
+.ms-games-top {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.ms-sync-box {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0.6rem 0.7rem 0.6rem 1rem;
+  border-radius: 14px;
+  background-color: var(--secondary-charcoal);
+  border: 1px solid var(--border-color);
+  min-width: 260px;
+}
+
+.ms-sync-meta {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 0.15rem;
+}
+
+.ms-sync-meta strong {
+  font-size: 0.88rem;
+}
+
+.ms-sync-meta span {
+  font-size: 0.75rem;
+  color: var(--muted-color);
+}
+
+.ms-sync-progress {
+  margin-top: 0.25rem;
+  height: 5px;
+  border-radius: 999px;
+  background-color: var(--secondary-background);
+  overflow: hidden;
+}
+
+.ms-sync-progress div {
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary-one), var(--primary-two));
+  transition: width 0.25s ease;
+}
+
+.ms-spin {
+  animation: msSpin 0.8s linear infinite;
+}
+
+@keyframes msSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* KPI Strip */
+.ms-games-kpis {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.85rem;
+}
+
+.ms-kpi-card {
+  background-color: var(--secondary-charcoal);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  padding: 1rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+}
+
+.ms-kpi-card span {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--muted-color);
+}
+
+.ms-kpi-card strong {
+  font-size: 1.32rem;
+  font-weight: 900;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.ms-kpi-up {
+  color: var(--correct-green2);
+}
+
+.ms-kpi-down {
+  color: var(--incorrect-red);
+}
+
+.ms-sf-tag {
+  font-size: 1.05rem !important;
+}
+
+/* Layered Filter Panel */
+.ms-filters-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  padding: 1.1rem 1.2rem;
+}
+
+.ms-filter-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.ms-filter-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-width: 56px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted-color);
+}
+
+.ms-filter-divider {
+  width: 1px;
+  height: 22px;
+  background-color: var(--border-color);
+}
+
+.ms-pill-group {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.ms-pill {
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.4rem 0.78rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-color);
+  background-color: var(--secondary-background);
+  color: var(--muted-color);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.ms-pill:hover {
+  color: var(--secondary-one);
+  border-color: var(--primary-one);
+}
+
+.ms-pill.active {
+  background-color: var(--secondary-one);
+  border-color: var(--secondary-one);
+  color: var(--secondary-two);
+}
+
+.ms-pill.subtle.active {
+  background-color: var(--teal-light);
+  border-color: var(--primary-two);
+  color: var(--primary-two);
+}
+
+/* Add crisp SVG sizing for MiniBoard */
+.ms-mini-board-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.ms-pill.win.active {
+  background-color: var(--correct-green2);
+  border-color: var(--correct-green2);
+  color: #070a0d;
+}
+
+.ms-pill.draw.active {
+  background-color: var(--close-yellow);
+  border-color: var(--close-yellow);
+  color: #070a0d;
+}
+
+.ms-pill.loss.active {
+  background-color: var(--incorrect-red);
+  border-color: var(--incorrect-red);
+  color: #f8f5f2;
+}
+
+.ms-custom-dates {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.8rem;
+  color: var(--muted-color);
+}
+
+.ms-custom-dates input {
+  background-color: var(--secondary-background);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 0.35rem 0.55rem;
+  color: var(--secondary-one);
+  font-family: inherit;
+  font-size: 0.8rem;
+}
+
+/* Deviations Toggle Switch */
+.ms-dev-switch-row {
+  justify-content: space-between;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--border-color2);
+}
+
+.ms-switch-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  cursor: pointer;
+}
+
+.ms-switch-label input {
+  display: none;
+}
+
+.ms-switch-track {
+  width: 42px;
+  height: 24px;
+  border-radius: 999px;
+  background-color: var(--secondary-background);
+  border: 1px solid var(--border-color);
+  padding: 2px;
+  display: inline-flex;
+  align-items: center;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.ms-switch-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background-color: var(--muted-color);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.ms-switch-label input:checked + .ms-switch-track {
+  background-color: var(--primary-light);
+  border-color: var(--primary-one);
+}
+
+.ms-switch-label input:checked + .ms-switch-track .ms-switch-thumb {
+  transform: translateX(18px);
+  background-color: var(--primary-one);
+}
+
+.ms-switch-text {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.ms-dev-count-pill {
+  font-size: 0.8rem;
+  color: var(--muted-color);
+}
+
+.ms-dev-count-pill strong {
+  color: var(--primary-one);
+}
+
+/* Date Groups */
+.ms-games-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.ms-date-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.ms-date-heading {
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: var(--muted-color);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding-left: 0.2rem;
+}
+
+.ms-games-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+/* Lichess + Midknight Hybrid Game Card */
+.ms-game-card {
+  padding: 0;
+  overflow: hidden;
+  transition: border-color 0.15s ease;
+}
+
+.ms-game-card:hover {
+  border-color: var(--primary-one);
+}
+
+.ms-game-card-main {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 0.85rem;
+  padding: 0.9rem 1rem;
+}
+
+.ms-game-card-clickable {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  flex: 1;
+  min-width: 0;
+  cursor: pointer;
+}
+
+.ms-res-letter {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 900;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ms-res-letter.win {
+  background-color: rgba(0, 210, 106, 0.16);
+  color: var(--correct-green2);
+  border: 1px solid rgba(0, 210, 106, 0.35);
+}
+
+.ms-res-letter.loss {
+  background-color: rgba(255, 41, 104, 0.15);
+  color: var(--incorrect-red);
+  border: 1px solid rgba(255, 41, 104, 0.35);
+}
+
+.ms-res-letter.draw {
+  background-color: rgba(255, 193, 7, 0.16);
+  color: var(--close-yellow);
+  border: 1px solid rgba(255, 193, 7, 0.35);
+}
+
+.ms-mini-board {
+  width: 86px;
+  height: 86px;
+  flex-shrink: 0;
+  border-radius: 9px;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  pointer-events: none;
+}
+
+.ms-game-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.16rem;
+  min-width: 0;
+}
+
+.ms-game-top-line {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.74rem;
+  color: var(--muted-color);
+  font-weight: 600;
+}
+
+.ms-game-opponent {
+  display: flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  font-size: 0.98rem;
+}
+
+.ms-game-opponent span {
+  font-size: 0.82rem;
+  color: var(--muted-color);
+  font-weight: 600;
+}
+
+.ms-game-term {
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.ms-game-term.win {
+  color: var(--correct-green2);
+}
+
+.ms-game-term.loss {
+  color: var(--incorrect-red);
+}
+
+.ms-game-term.draw {
+  color: var(--close-yellow);
+}
+
+.ms-game-opening-name {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--secondary-one);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ms-game-snippet {
+  font-size: 0.76rem;
+  color: var(--muted-color);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ms-game-right-zone {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-shrink: 0;
+}
+
+.ms-game-badges-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.4rem;
+}
+
+.ms-dev-badge,
+.ms-book-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.73rem;
+  font-weight: 800;
+  padding: 0.25rem 0.58rem;
+  border-radius: 999px;
+}
+
+.ms-dev-badge {
+  background-color: var(--primary-light);
+  color: var(--primary-one);
+}
+
+.ms-book-badge {
+  background-color: var(--teal-light);
+  color: var(--primary-two);
+}
+
+.ms-acc-chip {
+  font-size: 0.82rem;
+  font-weight: 800;
+  padding: 0.22rem 0.55rem;
+  border-radius: 8px;
+  background-color: var(--secondary-background);
+  border: 1px solid var(--border-color2);
+}
+
+.ms-expand-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  background-color: var(--secondary-background);
+  color: var(--secondary-one);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.ms-expand-btn:hover {
+  border-color: var(--primary-one);
+}
+
+/* Expandable Drawer */
+.ms-game-drawer {
+  padding: 0.95rem 1.1rem 1.15rem;
+  border-top: 1px solid var(--border-color2);
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.ms-mini-phases {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.ms-mp {
+  font-size: 0.8rem;
+  padding: 0.32rem 0.68rem;
+  border-radius: 8px;
+  background-color: var(--secondary-background);
+  border-left: 3px solid var(--primary-two);
+}
+
+.ms-mp.opening {
+  border-left-color: #14b8a6;
+}
+.ms-mp.mid {
+  border-left-color: #f59e0b;
+}
+.ms-mp.end {
+  border-left-color: #7c6bff;
+}
+
+.ms-dev-alert-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  padding: 0.85rem 1rem;
+  border-radius: 12px;
+  background-color: var(--primary-light);
+  border: 1px solid var(--primary-one);
+  font-size: 0.86rem;
+}
+
+.ms-dev-alert-box p {
+  font-size: 0.82rem;
+  color: var(--muted-color);
+  margin-top: 0.2rem;
+}
+
+.ms-sf-box {
+  padding: 0.85rem 1rem;
+  border-radius: 12px;
+  background-color: var(--secondary-background);
+  border: 1px solid var(--border-color2);
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.ms-sf-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.ms-sf-head span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.ms-sf-counts {
+  font-weight: 600;
+  color: var(--muted-color);
+}
+
+.ms-sf-box p {
+  font-size: 0.84rem;
+  color: var(--muted-color);
+  line-height: 1.45;
+}
+
+.ms-drawer-actions {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.ms-empty-games {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.85rem;
+  color: var(--muted-color);
+}
+
+@media (max-width: 780px) {
+  .ms-games-kpis {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .ms-game-card-main {
+    flex-direction: column;
+  }
+  .ms-game-right-zone {
+    justify-content: space-between;
+    padding-top: 0.55rem;
+    border-top: 1px solid var(--border-color2);
+  }
+  .ms-game-badges-col {
+    flex-direction: row;
+    align-items: center;
+  }
+  .ms-mini-board {
+    width: 74px;
+    height: 74px;
+  }
+}

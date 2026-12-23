@@ -1,0 +1,56 @@
+.ms-bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 120;
+  background-color: var(--nav-bg);
+  backdrop-filter: blur(14px);
+  border-top: 1px solid var(--border-color);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.ms-bottom-nav-inner {
+  max-width: 640px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  padding: 0.45rem 0.5rem;
+  gap: 0.25rem;
+}
+
+.ms-bottom-item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.22rem;
+  padding: 0.45rem 0.25rem;
+  border-radius: 12px;
+  text-decoration: none;
+  color: var(--muted-color);
+  transition: color 0.15s ease, background-color 0.15s ease, transform 0.15s ease;
+}
+
+.ms-bottom-item:hover {
+  color: var(--secondary-one);
+  background-color: var(--soft-black);
+}
+
+.ms-bottom-item.active {
+  color: var(--primary-one);
+  background-color: var(--primary-light);
+}
+
+.ms-bottom-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ms-bottom-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}

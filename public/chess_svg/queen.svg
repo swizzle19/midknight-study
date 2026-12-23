@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 180" fill="#FF3814">
+  <!-- Top Orb -->
+  <circle cx="60" cy="30" r="6" />
+  <!-- Inner Coronet Dome -->
+  <path d="M 44 50 C 48 36 72 36 76 50 C 72 47 66 50 60 46 C 54 50 48 47 44 50 Z" />
+  <!-- Outer Spiked Crown -->
+  <path d="M 33 52 L 42 57 L 48 49 L 55 56 L 60 48 L 65 56 L 72 49 L 78 57 L 87 52 L 78 73 H 42 Z" />
+  <!-- Upper Collar -->
+  <rect x="40" y="77" width="40" height="5" rx="2.5" />
+  <!-- Lower Collar -->
+  <rect x="35" y="85" width="50" height="6" rx="3" />
+  <!-- Body -->
+  <path d="M 43 95 H 77 C 78 115 82 132 88 142 H 32 C 38 132 42 115 43 95 Z" />
+  <!-- Upper Base -->
+  <path d="M 28 146 H 92 L 96 157 H 24 Z" />
+  <!-- Bottom Base Plate -->
+  <rect x="20" y="161" width="80" height="9" rx="2.5" />
+</svg>
